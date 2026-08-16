@@ -1,11 +1,36 @@
-# React — useRef & Custom Hooks
+# React — useRef & Custom Hooks (Examples)
 
-Explores useRef and shows how to extract reusable logic into custom hooks.
+<p><a href="https://github.com/pafuluofu/react-useref-custom-hooks">Source</a></p>
 
-🔗 **Live demo:** https://pafuluofu.github.io/react-useref-custom-hooks/
+## Overview
 
-## Built with
-HTML · CSS · JavaScript
+Examples covering `useRef` — for mutable values and DOM access — and how to extract reusable logic into custom hooks. Each numbered folder is self-contained.
 
-## Run locally
-Open `index.html` in any modern browser.
+## ✨ Features
+
+- Variable vs state vs ref comparison
+- Accessing DOM elements with refs
+- Extracting logic into a custom hook
+
+## 🛠️ Tech stack
+
+- **React** — useRef, custom hooks
+- **Vite** — Per-example tooling
+
+## 🎓 What it demonstrates
+
+- `useRef` for values that persist without re-rendering
+- Refs for imperative DOM access
+- Authoring reusable custom hooks
+
+## 🚀 Getting started
+
+This repo holds several example folders. Open a folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
+---
+<sub>Learning project — a set of examples.</sub>
